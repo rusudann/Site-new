@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "cliVersion": "3.85.1",
+  "createdAt": "2026-12-08T18:59:10.686Z",
+  "files": [
+    {
+      "path": ".claude-flow/.gitignore",
+      "sha256": "35f419269e68db4e19e59cfb3161e73d76ef441a6dd55a45508df5911e4fda30"
+    },
+    {
+      "path": ".claude-flow/CAPABILITIES.md",
+      "sha256": "a4db55faad29fdb7eba9147ef201dd2d4d74f6df07355118d3d83a866d259fbb"
+    },
+    {
+      "path": ".claude-flow/config.yaml",
+      "sha256": "03842bbe72ece9cf13f4fa523fe7034a8838974c27fe312e67918b15f0dbccbb"
+    },
+    {
+      "path": ".claude/skills/hooks-automation/SKILL.md",
+      "sha256": "4065838f6b376b927c63a0673d4c10956e5da7ff621b766c097f4a0ffd304855"
+    },
+    {
+      "path": ".claude/skills/pair-programming/SKILL.md",
+      "sha256": "6d3540456848baf6e019bd902444bbb1f3104d406d677b17d7f2c65cdcbfcdd2"
+    },
+    {
+      "path": ".claude/skills/skill-builder/SKILL.md",
+      "sha256": "976919c7748b12288dd7210f7049c73fa199c8e8477b392dfadd7f94f3cbef9a"
+    },
+    {
+      "path": ".claude/skills/swarm-advanced/SKILL.md",
+      "sha256": "e106322eab41409b5e8be505e952ff2ea375a99819839daac48ad3c98ac52444"
+    },
+    {
+      "path": ".claude/skills/swarm-orchestration/SKILL.md",
+      "sha256": "82aed2dd1ec0c7040d5b4d77f316627afa0d06366bd7dee31edc5e001728f2ac"
+    },
+    {
+      "path": ".claude/skills/verification-quality/SKILL.md",
+      "sha256": "89cff38bd055a341eb22a08c220d85a3fc5b19bfe123c39ddedede4d53a924fa"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "12978b50f736ea0d58d8dd7bcf7c27b8b62b92341e79766cbf2eec814d9be726"
+    }
+  ],
+  "createdConfigFiles": [
+    ".claude/settings.json",
+    ".mcp.json"
+  ]
+}
